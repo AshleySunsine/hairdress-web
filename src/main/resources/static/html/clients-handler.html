@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Парикмахерская - Управление клиентами</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>👥 Управление клиентами</h1>
+
+    <div class="info-box">
+        Управление базой клиентов парикмахерской. Выберите действие:
+    </div>
+
+    <div class="user-info">
+        <h3>📋 Операции с клиентами</h3>
+        <p>Добавление, редактирование, удаление и просмотр информации о клиентах</p>
+    </div>
+
+    <div class="actions">
+        <button class="btn btn-primary" id="addClientBtn">
+            ➕ Добавить клиента
+        </button>
+
+        <button class="btn btn-info" id="listClientsBtn">
+            📋 Список клиентов
+        </button>
+
+        <button class="btn btn-back" id="backBtn">
+            ◀️ Назад
+        </button>
+    </div>
+
+    <div class="result" id="result" style="display: none;">
+        <h3>Результат запроса</h3>
+        <pre id="resultText"></pre>
+    </div>
+
+    <div class="version">
+        Версия 1.0.0 • Парикмахерская PRO
+    </div>
+</div>
+
+<script src="/js/clients-handler.js"></script>
+</body>
+</html>

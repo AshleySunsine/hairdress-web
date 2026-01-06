@@ -1,0 +1,241 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info-box {
+    background: #f0f7ff;
+    border-left: 4px solid #667eea;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.user-info {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.user-info h3 {
+    margin-top: 0;
+    color: #495057;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #48bb78;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #38a169;
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background: #f56565;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #e53e3e;
+    transform: translateY(-2px);
+}
+
+.result {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.result h3 {
+    margin-top: 0;
+    color: #2d3748;
+}
+
+.result pre {
+    background: #edf2f7;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+.version {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    color: #718096;
+    font-size: 14px;
+}
+
+.btn-info {
+    background: #4299e1;
+    color: white;
+}
+
+.btn-info:hover {
+    background: #3182ce;
+    transform: translateY(-2px);
+}
+
+.btn-back {
+    background: #a0aec0;
+    color: white;
+    margin-top: 20px;
+}
+
+.btn-back:hover {
+    background: #718096;
+    transform: translateY(-2px);
+}
+
+/* Стили для неактивной кнопки */
+.btn-disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #cccccc !important;
+}
+
+.btn-disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Стили для активной кнопки */
+.btn-active {
+    opacity: 1;
+    cursor: pointer;
+    background-color: #007bff !important; /* или ваш основной цвет */
+}
+
+.btn-active:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Стили для полей ввода */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 15px;
+    color: #667eea;
+    font-size: 18px;
+    z-index: 1;
+}
+
+.modern-input, .modern-textarea {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    font-size: 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+    transition: all 0.3s ease;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.modern-textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.5;
+    padding-top: 15px;
+}
+
+.modern-input:focus, .modern-textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.modern-input::placeholder, .modern-textarea::placeholder {
+    color: #a0aec0;
+    opacity: 1;
+}
+
+.input-hint {
+    font-size: 13px;
+    color: #718096;
+    margin-top: 5px;
+    padding-left: 5px;
+}
+
+/* Стили для валидации */
+.modern-input.error, .modern-textarea.error {
+    border-color: #fc8181;
+    background-color: #fff5f5;
+}
+
+.modern-input.valid, .modern-textarea.valid {
+    border-color: #48bb78;
+    background-color: #f0fff4;
+}
+
+/* Стили при наведении */
+.modern-input:hover, .modern-textarea:hover {
+    border-color: #cbd5e0;
+}
+

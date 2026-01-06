@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Web App - Клиенты</title>
+    <link rel="stylesheet" href="/css/client-list-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <h1><i class="fas fa-users"></i> Список клиентов</h1>
+        <div class="header-actions">
+            <button id="refreshBtn" class="btn btn-secondary">
+                <i class="fas fa-sync-alt"></i> Обновить
+            </button>
+        </div>
+    </header>
+    <div class="header-actions">
+        <button class="btn btn-back" id="backBtn">
+            ◀️ Назад
+        </button>
+    </div>
+    <!-- Информация о загрузке -->
+    <div class="table-info" id="tableInfo">
+        Загрузка данных...
+    </div>
+
+    <!-- Таблица -->
+    <div class="table-container">
+        <table id="clientsTable">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Имя</th>
+                <th>Возраст</th>
+                <th>Комментарий</th>
+                <th>Последний визит</th>
+                <th>Телефон</th>
+                <th>Telegram</th>
+                <th>Создан</th>
+                <th>Обновлен</th>
+            </tr>
+            </thead>
+            <tbody id="tableBody">
+            <!-- Данные будут загружены через JavaScript -->
+            </tbody>
+        </table>
+
+        <!-- Пагинация -->
+        <div class="pagination" id="pagination">
+            <!-- Пагинация будет сгенерирована через JavaScript -->
+        </div>
+    </div>
+
+    <!-- Уведомления -->
+    <div id="notification" class="notification"></div>
+</div>
+
+<!-- Контейнер для действий с выбранным клиентом -->
+<div id="clientActions" style="display: none; margin-top: 30px;">
+    <div style="margin-bottom: 20px;">
+        <button id="editClientBtn" class="btn btn-primary">
+            <i class="fas fa-edit"></i> Редактировать
+        </button>
+        <button id="deleteClientBtn" class="btn btn-danger" style="margin-left: 10px;">
+            <i class="fas fa-trash"></i> Удалить
+        </button>
+    </div>
+
+    <!-- Контейнер для информации о клиенте -->
+    <div id="clientInfo">
+        <h3>Информация о клиенте</h3>
+        <div id="clientDetails" style="
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        ">
+            <p>Выберите клиента для просмотра информации</p>
+        </div>
+    </div>
+</div>
+
+<script src="/js/client-list.js"></script>
+</body>
+</html>

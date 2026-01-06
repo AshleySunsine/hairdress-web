@@ -1,0 +1,20 @@
+@echo off
+echo Установка Node.js и localtunnel для Telegram WebApp...
+echo.
+
+echo Шаг 1: Скачивание Node.js...
+powershell -Command "Invoke-WebRequest -Uri 'https://nodejs.org/dist/v20.10.0/node-v20.10.0-x64.msi' -OutFile '%TEMP%\nodejs-install.msi'"
+
+echo Шаг 2: Установка Node.js...
+msiexec /i "%TEMP%\nodejs-install.msi" /quiet ADDLOCAL=ALL
+
+echo Шаг 3: Обновление PATH...
+setx PATH "%PATH%;d:\Program Files\nodejs\"
+
+echo Шаг 4: Установка localtunnel...
+call npm install -g localtunnel
+
+echo.
+echo Установка завершена!
+echo Перезапустите PowerShell и выполните: lt --port 8080
+pause

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Парикмахерская - Главная</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>✨ Парикмахерская ✨</h1>
+
+    <div class="info-box">
+        Добро пожаловать в систему управления парикмахерской! Выберите нужный раздел:
+    </div>
+
+    <div class="actions">
+        <button class="btn btn-primary" id="clientsBtn">
+            👥 Управление клиентами
+        </button>
+
+        <button class="btn btn-secondary" id="servicesBtn">
+            📅 Записи на услуги
+        </button>
+
+        <button class="btn btn-danger" id="reportsBtn">
+            📊 Отчёты и статистика
+        </button>
+    </div>
+
+    <div class="result" id="result" style="display: none;">
+        <h3>Результат запроса</h3>
+        <pre id="resultText"></pre>
+    </div>
+
+    <div class="version">
+        Версия 1.0.0 • Парикмахерская PRO
+    </div>
+</div>
+
+<script src="/js/telegram-webapp.js"></script>
+<script src="/js/main-page.js"></script>
+</body>
+</html>
